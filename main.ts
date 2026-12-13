@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const review =
-  "★☆☆☆☆ He keeps dying to the same boss, hoards potions, skips cutscenes, then blames my hitbox.";
+  '★☆☆☆☆ He respawned into the same boss slam 14 times, skipped my only cutscene, hoards 99 potions "for later," then blamed my hitbox — I did the dying, he did the reviewing.';
 
 function validate(line: string): void {
   if (!line || line.includes("\n") || line.includes("\r")) {
